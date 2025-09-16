@@ -1,0 +1,16 @@
+.responsive-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (min-width: 1024px) {
+  .responsive-grid {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .responsive-grid > * {
+    flex: 1;
+  }
+}
